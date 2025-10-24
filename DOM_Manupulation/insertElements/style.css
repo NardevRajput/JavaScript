@@ -1,0 +1,8 @@
+#Box1,#Box2,#Box3,#Box4 {
+height: auto;
+width: 100px;
+color: red;
+background-color: pink;
+border: 1px solid black;
+margin: 10px;
+}
